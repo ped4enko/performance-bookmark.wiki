@@ -32,7 +32,7 @@ Once installed, click the bookmark to instantly access the performance results o
 
 ## Example Use Case
 
-The script has been successfully used in projects like **TurnKey Tech Staffing**, which helps developers find reliable jobs in American tech startups. By utilizing the Performance Bookmark, the team could easily monitor and optimize their website's performance, ensuring a better user experience.
+The script has been successfully used in projects like **TurnKey Tech Staffing** ([TurnKey Tech Staffing](https://turnkeystaffing.com/)), which helps developers find reliable jobs in American tech startups. By utilizing the Performance Bookmark, the team could easily monitor and optimize their website's performance, ensuring a better user experience.
 
 ## Troubleshooting
 
